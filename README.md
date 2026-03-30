@@ -75,15 +75,11 @@ You may follow [example.py](./example.py) for detailed hyper-parameters.
 python app.py
 ```
 
-## 🧱 Mesh Decoding
-
-While decoding SLAT to a mesh is not the main focus of our paper (we used only Gaussian splattings in the paper), we introduce an overlapping-patch SDF representation. Similar to the overlapping patch-wise flow in our paper, we first decode SLAT into SDFs in a patch-by-patch manner. These SDF patches are then combined into a single SDF by averaging values in the overlapping regions. Inspired by [TRELLISWorld](https://arxiv.org/abs/2510.23880), we apply a cosine-based weighting to avoid near-zero SDF values at the seams. Finally, we extract the mesh from the combined SDF in a single step.
-
 ## 📚 Citation
 ```bibtex
 @inproceedings{yoon2026extend3d,
     title     = {Extend3D: Town-scale 3D Generation},
-    author    = {Seungwoo, Yoon, and Jinmo, Kim, and Jaesik, Park},
+    author    = {Yoon, Seungwoo, and Kim, Jinmo, and Park, Jaesik},
     booktitle = {Proceedings of the Computer Vision and Pattern Recognition Conference},
     year      = {2026}
 }
